@@ -1,4 +1,4 @@
-# Project: Email Spam Filter Classifier
+# Project: Email Spam Filter 
 
 ## Overview
 This project implements a Machine Learning pipeline in Python to classify emails into two categories: **Spam** (unsolicited commercial emails) or **Ham** (legitimate/regular emails). 
